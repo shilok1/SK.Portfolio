@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shilok Kumar — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">SK<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-gradient"></div>
+    <div class="hero-noise"></div>
+    <div class="hero-grid"></div>
+
+    <div class="hero-content">
+      <div class="hero-left">
+        <p class="hero-eyebrow">Hello, I'm</p>
+        <h1 class="hero-name">
+          <span class="line-wrap"><span class="reveal-line">Shilok</span></span>
+          <span class="line-wrap"><span class="reveal-line accent-text">Kumar</span></span>
+        </h1>
+        <p class="hero-role">
+          <span class="typed-text"></span><span class="cursor-blink">|</span>
+        </p>
+        <p class="hero-desc">
+          Crafting modern digital experiences with clean code and thoughtful design.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-glow">View Work <span class="btn-arrow">→</span></a>
+          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        </div>
+        <div class="hero-scroll-hint">
+          <span>Scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-illustration">
+          <div class="orbit-ring ring-1"></div>
+          <div class="orbit-ring ring-2"></div>
+          <div class="orbit-ring ring-3"></div>
+          <div class="avatar-core">
+            <div class="avatar-inner">
+              <div class="avatar-initials">SK</div>
+              <div class="avatar-glow"></div>
+            </div>
+          </div>
+          <div class="orbit-dot dot-1"></div>
+          <div class="orbit-dot dot-2"></div>
+          <div class="orbit-dot dot-3"></div>
+          <div class="tech-badge badge-1">HTML</div>
+          <div class="tech-badge badge-2">PHP</div>
+          <div class="tech-badge badge-3">JS</div>
+          <div class="tech-badge badge-4">CSS</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span class="label-text">About Me</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title reveal-up">Who I Am</h2>
+          <p class="about-para reveal-up">
+            I'm <strong>Shilok Kumar</strong>, a passionate beginner full-stack developer on a mission to build beautiful, functional web applications. I love turning ideas into reality through code — from pixel-perfect frontends to solid backend logic.
+          </p>
+          <p class="about-para reveal-up">
+            I believe great software starts with great design thinking. Every project I work on, I bring curiosity, clean code practices, and a drive to keep growing every single day.
+          </p>
+          <div class="about-tags reveal-up">
+            <span class="tag">Problem Solver</span>
+            <span class="tag">Clean Code</span>
+            <span class="tag">Fast Learner</span>
+            <span class="tag">Team Player</span>
+          </div>
+        </div>
+        <div class="about-stats reveal-up">
+          <div class="stat-card">
+            <div class="stat-num">6+</div>
+            <div class="stat-label">Technologies</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">Curiosity</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Dedication</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">24/7</div>
+            <div class="stat-label">Learning Mode</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span class="label-text">My Skills</span>
+      </div>
+      <h2 class="section-title reveal-up">Tech Stack</h2>
+      <p class="section-sub reveal-up">Technologies I work with to bring ideas to life</p>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal-up" data-skill="90">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 4l1.5 16.5L12 22l6.5-1.5L20 4H4z" stroke="currentColor" stroke-width="1.5"/><path d="M16 8H8l.5 5h7L15 17l-3 1-3-1-.2-2" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="skill-name">HTML5</h3>
+          <p class="skill-desc">Semantic markup & accessibility-first structure</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="90"></div>
+          </div>
+          <span class="skill-percent">90%</span>
+        </div>
+
+        <div class="skill-card reveal-up" data-skill="85">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 4l1.5 16.5L12 22l6.5-1.5L20 4H4z" stroke="currentColor" stroke-width="1.5"/><path d="M16.5 8h-9l.3 3.5h8.4l-.5 4.5-3.7 1-3.7-1-.25-2.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="skill-name">CSS3</h3>
+          <p class="skill-desc">Layouts, animations & responsive design</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="85"></div>
+          </div>
+          <span class="skill-percent">85%</span>
+        </div>
+
+        <div class="skill-card reveal-up" data-skill="75">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 3h18v18H3V3z" stroke="currentColor" stroke-width="1.5"/><path d="M15 9.5v5l-3 1.5m0 0L9 14.5V9.5m3 6.5v-7" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="skill-name">JavaScript</h3>
+          <p class="skill-desc">Dynamic interactions & DOM manipulation</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="75"></div>
+          </div>
+          <span class="skill-percent">75%</span>
+        </div>
+
+        <div class="skill-card reveal-up" data-skill="80">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" stroke="currentColor" stroke-width="1.5"/><path d="M8 12h8M8 8h8M8 16h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="skill-name">Bootstrap</h3>
+          <p class="skill-desc">Rapid UI development with component library</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="80"></div>
+          </div>
+          <span class="skill-percent">80%</span>
+        </div>
+
+        <div class="skill-card reveal-up" data-skill="70">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3C7.58 3 4 4.79 4 7v10c0 2.21 3.58 4 8 4s8-1.79 8-4V7c0-2.21-3.58-4-8-4z" stroke="currentColor" stroke-width="1.5"/><path d="M4 12c0 2.21 3.58 4 8 4s8-1.79 8-4M4 7c0 2.21 3.58 4 8 4s8-1.79 8-4" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="skill-name">PHP</h3>
+          <p class="skill-desc">Server-side logic & backend development</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="70"></div>
+          </div>
+          <span class="skill-percent">70%</span>
+        </div>
+
+        <div class="skill-card reveal-up" data-skill="72">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="5" rx="9" ry="3" stroke="currentColor" stroke-width="1.5"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5" stroke="currentColor" stroke-width="1.5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="skill-name">MySQL</h3>
+          <p class="skill-desc">Database design & query optimization</p>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="72"></div>
+          </div>
+          <span class="skill-percent">72%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span class="label-text">Projects</span>
+      </div>
+      <h2 class="section-title reveal-up">Featured Work</h2>
+      <p class="section-sub reveal-up">Projects that showcase my skills and passion</p>
+
+      <div class="projects-grid">
+        <div class="project-card reveal-up">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-num">01</div>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+          </div>
+          <h3 class="project-title">Portfolio Website</h3>
+          <p class="project-desc">A stunning personal portfolio with smooth animations, dark neon aesthetic, and responsive design. Built with vanilla HTML, CSS, and JavaScript.</p>
+          <div class="project-footer">
+            <a href="#" class="project-link">View Project <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-num">02</div>
+            <div class="project-tags">
+              <span>PHP</span><span>MySQL</span><span>Bootstrap</span>
+            </div>
+          </div>
+          <h3 class="project-title">Task Manager App</h3>
+          <p class="project-desc">A full-stack task management system with user authentication, CRUD operations, and a clean Bootstrap UI backed by PHP and MySQL database.</p>
+          <div class="project-footer">
+            <a href="#" class="project-link">View Project <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-num">03</div>
+            <div class="project-tags">
+              <span>JS</span><span>CSS</span><span>API</span>
+            </div>
+          </div>
+          <h3 class="project-title">Weather Dashboard</h3>
+          <p class="project-desc">An interactive weather dashboard fetching real-time data from an open API. Features animated weather cards, location search, and responsive layout.</p>
+          <div class="project-footer">
+            <a href="#" class="project-link">View Project <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-num">04</div>
+            <div class="project-tags">
+              <span>PHP</span><span>MySQL</span><span>HTML</span>
+            </div>
+          </div>
+          <h3 class="project-title">Student Portal</h3>
+          <p class="project-desc">A full-featured student management portal with login system, grade tracking, attendance records, and an admin panel built with PHP and MySQL.</p>
+          <div class="project-footer">
+            <a href="#" class="project-link">View Project <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span class="label-text">Contact</span>
+      </div>
+      <h2 class="section-title reveal-up">Let's Connect</h2>
+      <p class="section-sub reveal-up">Have a project in mind? Let's build something great together.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-up">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.5"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="mailto:skmakwana8e3@gmail.com" class="contact-value">skmakwana8e3@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">Location</p>
+              <span class="contact-value">Available Worldwide (Remote)</span>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-up" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-glow btn-full">
+            Send Message <span class="btn-arrow">→</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">SK<span class="dot">.</span></div>
+        <p class="footer-text">Designed & Built by <strong>Shilok Kumar</strong></p>
+        <p class="footer-copy">© 2025 All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
